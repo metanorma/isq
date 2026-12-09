@@ -29,6 +29,6 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "sdu_smart", "~> 0.1.0"
-  spec.add_dependency "lutaml-model", "~> 0.8.0"
+  spec.add_dependency "lutaml", "~> 0.12.0"
   spec.add_dependency "thor", "~> 1.3"
 end
