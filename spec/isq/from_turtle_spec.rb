@@ -34,8 +34,8 @@ RSpec.describe "from_turtle round-trip" do
     end
 
     it "preserves has_unit" do
-      # from_turtle returns scalar for single-element collections; uri_reference predicates compact URIs back
-      expect(parsed.has_unit).to eq("isq:unit-m")
+      # has_unit is a collection, so from_turtle yields an array; uri_reference predicates compact URIs back
+      expect(parsed.has_unit).to eq(["isq:unit-m"])
     end
 
     it "round-trips scalar attributes back to Turtle" do
@@ -66,8 +66,8 @@ RSpec.describe "from_turtle round-trip" do
     end
 
     it "preserves notation" do
-      # from_turtle returns scalar for single-element collections
-      expect(parsed.notation).to eq("p ^^ q")
+      # notation is a collection, so from_turtle yields an array
+      expect(parsed.notation).to eq(["p ^^ q"])
     end
 
     it "round-trips back to Turtle" do
@@ -96,8 +96,8 @@ RSpec.describe "from_turtle round-trip" do
     end
 
     it "preserves notation" do
-      # from_turtle returns scalar for single-element collections
-      expect(parsed.notation).to eq("m")
+      # notation is a collection, so from_turtle yields an array
+      expect(parsed.notation).to eq(["m"])
     end
   end
 
